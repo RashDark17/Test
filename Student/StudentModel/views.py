@@ -2,24 +2,31 @@ from django.shortcuts import render, requests, HTTPExceptions
 from django.db import models
 from Pydantic import BaseModels
 
-class BaseModels(models.Models):
+class Create(models.Models):
     StudentID : object
-    Name : object
+    Name : str
     Email : object
-    Course : object
+    Course : str
 
-def add_Student(BaseModels):
-    add_Student.create(id:{StudentID},
-                       name:{Name},
-                       email:{Email},
-                       course:{Course})
-    
-    
-    
-def get_Student(models,render,requests):
-    requests.get()
+c = Create()
 
-def Update_Student(models,render,requests):
+def add_Student(Create):
+    StudentID : object
+    Name : str
+    Email : object
+    Course : str
     
+
+def get_Student(Create,StudentID:object):
+    get_Student.Create.get('ID=')
+    if 'ID' == StudentID:
+        return StudentID
+    
+def Update_Student(Create,StudentID:object):
+    data = Create.dict()
+    Update_Student.get('ID=')
+    if 'ID' == StudentID:
+        'ID' == 
 
 def delete_Student(models,render,requests):
+    
