@@ -1,7 +1,7 @@
 from fastapi import FastAPI,HTTPExceptions
 from pydantic import BaseModel
 from typing import Optional
-from models import Book_Management
+from Bookmodels import Book_Management
 import uvicorn
 
 App = FastAPI()
@@ -24,7 +24,7 @@ def getBookFacts():
     return Book_Management
 
 @App.get('/books/{ID}')
-def getBooks(BookID:object):
+def getBooks(BookID:str):
     if 'ID' == BookID:
         return BookID
 
@@ -42,7 +42,7 @@ def updateBooks(BookID:str, Books :BookUpdate):
     if error:
         return('Details not updated')
 
-@App.delete('books/{ID}')
+@App.delete('/books/{ID}')
 def deleteBooks(BookID:str):
     book_del = Book.delete(BookID)
     if error:
