@@ -1,0 +1,76 @@
+2. Section B – MCQs (25 × 2 = 50 Marks)
+Choose the Correct Answer:
+
+a) Which file contains Django Models?
+Ans : C. models.py
+
+b) Which command creates migration files?
+Ans : B. makemigrations
+
+c) What does MVT stand for?
+Ans : A. Model View Template
+
+d) Which file handles URL routing?
+Ans : B. urls.py
+
+e) Which ORM method retrieves all records?
+Ans : C. all()
+
+f) Which FastAPI decorator creates a GET endpoint?
+Ans : B. @app.get
+
+g) Which library is used for validation in FastAPI?
+Ans : C. Pydantic
+
+h) Which status code indicates successful creation?
+Ans : B. 201
+
+i) Which command starts Django development server?
+Ans : C. runserver
+
+j) Which ORM method retrieves a single object?
+Ans : C. get()
+
+k) What is the default database in Django?
+Ans : C. SQLite
+
+l) Which HTTP method updates a resource?
+Ans : C. PUT
+m) Which file contains project settings?
+Ans : B. settings.py
+
+n) Which server commonly runs FastAPI?
+Ans : C. Uvicorn
+
+o) Which ORM method filters records?
+Ans : C. filter()
+
+p) Which decorator creates POST endpoints?
+Ans : C. @app.post
+
+q) Purpose of Django Admin?
+Ans : C. Administrative Interface
+
+r) FastAPI is known for:
+Ans : B. High Performance
+
+s) Which HTTP method removes data?
+Ans : A. DELETE
+
+t) Swagger UI is used for:
+Ans : B. API Documentation
+
+u) Which FastAPI class is used for validation?
+Ans : A. Model
+
+v) What format is commonly used in APIs?
+Ans : C. JSON
+
+w) Which Django command applies migrations?
+Ans : B. migrate
+
+x) Which HTTP method retrieves data?
+Ans : C. GET
+
+y) Which framework is specifically designed for high-performance APIs?
+Ans : C. FastAPI
